@@ -1,0 +1,5 @@
+{
+  "name": "AI Data Visualization Dashboard",
+  "description": "An intelligent dashboard that transforms raw, pasted data into insightful visualizations and an executive summary. Users can interact with a built-in chatbot for further questions and analysis.",
+  "requestFramePermissions": []
+}
